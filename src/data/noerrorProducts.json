@@ -1,14 +1,14 @@
 {
- "fetchedAt": "2026-11-29T23:27:16.855Z",
+ "fetchedAt": "2026-12-06T23:44:23.398Z",
  "source": "https://www.pjbsports.com",
- "count": 205,
+ "count": 204,
  "byCategory": {
   "배드민턴 가방": 42,
   "배드민턴 의류": 76,
   "배드민턴라켓": 12,
   "Acc": 19,
   "2026SS": 27,
-  "셔틀콕": 4,
+  "셔틀콕": 3,
   "배드민턴화": 5,
   "🔥OUTLET🔥": 20
  },
@@ -116,7 +116,6 @@
   1228,
   1229,
   1230,
-  1236,
   1237,
   1243,
   1244,
@@ -3731,24 +3730,6 @@
    ],
    "description": "[ 상품 설명 ]깃 털 : 고급 탈색 거위 깃털코르크 : 2단 합성 코르크구 성 : 12개입5타 이상 무료 배송",
    "url": "https://www.pjbsports.com/shop_view/1251"
-  },
-  {
-   "idx": 1231,
-   "name": "SOL BLACK 쏠블랙",
-   "modelCode": "SOL BLACK 쏠블랙",
-   "brand": "PJB",
-   "category": "셔틀콕",
-   "color": null,
-   "size": null,
-   "price": 28000,
-   "originalPrice": null,
-   "soldOut": false,
-   "images": [
-    "https://cdn.imweb.me/thumbnail/20250425/72a80a3494598.jpg",
-    "https://cdn.imweb.me/thumbnail/20250425/e95df709ab250.jpg"
-   ],
-   "description": "[ 상품 설명 ]깃 털 : 고급 탈색 거위 깃털코르크 : 합성 2단 코르크구 성 : 12개입5타 이상 무료 배송",
-   "url": "https://www.pjbsports.com/shop_view/1231"
   },
   {
    "idx": 1168,
