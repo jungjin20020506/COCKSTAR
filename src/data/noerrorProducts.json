@@ -1,16 +1,16 @@
 {
- "fetchedAt": "2026-12-06T23:44:23.398Z",
+ "fetchedAt": "2026-12-14T07:18:05.174Z",
  "source": "https://www.pjbsports.com",
- "count": 204,
+ "count": 203,
  "byCategory": {
   "배드민턴 가방": 42,
   "배드민턴 의류": 76,
   "배드민턴라켓": 12,
   "Acc": 19,
   "2026SS": 27,
-  "셔틀콕": 3,
   "배드민턴화": 5,
-  "🔥OUTLET🔥": 20
+  "🔥OUTLET🔥": 20,
+  "셔틀콕": 2
  },
  "skipIdx": [
   304,
@@ -182,7 +182,6 @@
   1526,
   1527,
   1529,
-  1532,
   1539,
   1540,
   1541,
@@ -824,24 +823,6 @@
    "url": "https://www.pjbsports.com/shop_view/1533"
   },
   {
-   "idx": 1530,
-   "name": "NOERROR BASIC 노에러 베이직",
-   "modelCode": "NOERROR BASIC 노에러 베이직",
-   "brand": "NOERROR",
-   "category": "셔틀콕",
-   "color": null,
-   "size": null,
-   "price": 26000,
-   "originalPrice": null,
-   "soldOut": false,
-   "images": [
-    "https://cdn.imweb.me/thumbnail/20260513/8fe70bdf1a8940d1.jpg",
-    "https://cdn.imweb.me/thumbnail/20260513/f711756a20c543c1.jpg"
-   ],
-   "description": "[ 상품 설명 ]깃 털 : 고급 탈색 거위 깃털코르크 : 2단 합성 코르크구 성 : 12개입5타 이상 무료 배송",
-   "url": "https://www.pjbsports.com/shop_view/1530"
-  },
-  {
    "idx": 1528,
    "name": "TW-M4 (스포츠 타월)",
    "modelCode": "TW-M4 (스포츠 타월)",
@@ -1223,7 +1204,7 @@
     "https://cdn.imweb.me/thumbnail/20260320/b7738a9d2dc64.jpg",
     "https://cdn.imweb.me/thumbnail/20260320/57c7a9ffa24fa.jpg"
    ],
-   "description": "[ 제품 스펙 ]제품명 : PERSEUS Ⅱ (페르세우스 2)프레임 : H.M CARBON GRAPHITE + GLASS FIBER샤프트 : H.M CARBON GRAPHITE + GLASS FIB...",
+   "description": "[ 제품 스펙 ]제품명 : PERSEUS Ⅱ (페르세우스II)프레임 : H.M CARBON GRAPHITE + GLASS FIBER샤프트 : H.M CARBON GRAPHITE + GLASS FIB...",
    "url": "https://www.pjbsports.com/shop_view/1487"
   },
   {
